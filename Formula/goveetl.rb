@@ -5,21 +5,21 @@
 class Goveetl < Formula
   desc "Command-line client for Govee cloud, app, and LAN APIs"
   homepage "https://github.com/jwmoss/goveetl"
-  version "1.2.3"
+  version "1.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jwmoss/goveetl/releases/download/v1.2.3/goveetl_1.2.3_darwin_amd64.tar.gz"
-      sha256 "786d012a5547c7f942ac5de771f8c0f1eb3dbfb5d971a34814f47391a9ae29e1"
+      url "https://github.com/jwmoss/goveetl/releases/download/v1.3.0/goveetl_1.3.0_darwin_amd64.tar.gz"
+      sha256 "b8e75bdeb9e4e27e76535743d390dd936434db36efe888f09ccf70ae6f32f90a"
 
       define_method(:install) do
         bin.install "goveetl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jwmoss/goveetl/releases/download/v1.2.3/goveetl_1.2.3_darwin_arm64.tar.gz"
-      sha256 "652e94c4274eae4833dba536e7fa167d5ef111040b63d9a9087e04e46188f753"
+      url "https://github.com/jwmoss/goveetl/releases/download/v1.3.0/goveetl_1.3.0_darwin_arm64.tar.gz"
+      sha256 "2c68732f7f5c415f149b7aa416c2b24546844414c47e29a8ef13c0f8f92721f6"
 
       define_method(:install) do
         bin.install "goveetl"
@@ -29,15 +29,15 @@ class Goveetl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jwmoss/goveetl/releases/download/v1.2.3/goveetl_1.2.3_linux_amd64.tar.gz"
-      sha256 "aba941749b13d266cfb5a669f59756fa05414767b7c53702ffafee7403721f19"
+      url "https://github.com/jwmoss/goveetl/releases/download/v1.3.0/goveetl_1.3.0_linux_amd64.tar.gz"
+      sha256 "633b84bd1610997a437375dde9263d15f27d608d64aa5bd4938c44d9fa53d3fa"
       define_method(:install) do
         bin.install "goveetl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jwmoss/goveetl/releases/download/v1.2.3/goveetl_1.2.3_linux_arm64.tar.gz"
-      sha256 "1255e29d06e10d83c6196adca6b9106bf56027e1348c815154f8c1f51adb7b2e"
+      url "https://github.com/jwmoss/goveetl/releases/download/v1.3.0/goveetl_1.3.0_linux_arm64.tar.gz"
+      sha256 "aa3c1c3fa75c6e514148e85d0fddb402f1cb50be7f0c2e2563d5e9a1b05cff15"
       define_method(:install) do
         bin.install "goveetl"
       end
